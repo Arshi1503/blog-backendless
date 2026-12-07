@@ -1,0 +1,21 @@
+import { Link } from "react-router";
+import { Button } from "./ui/button";
+
+interface NotFoundProps {
+  message?: string;
+  showBtnHome?: boolean;
+}
+
+function NotFound(props: NotFoundProps) {
+  return (
+    <div className="flex flex-col h-40 items-center justify-center">
+      <p>{props.message ? props.message : "Not found"}</p>
+      {props.showBtnHome && (
+        <Link to="/">
+          <Button>Home</Button>
+        </Link>
+      )}
+    </div>
+  );
+}
+export default NotFound;
