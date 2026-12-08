@@ -13,7 +13,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import BlogDetail from "./pages/BlogDetail";
 import RootLayout from "./layouts/RootLayout";
 import CreateBlog from "./pages/CreateBlog";
-import toast, { Toaster } from 'react-hot-toast';
+import { Toaster } from 'react-hot-toast';
 
 const router = createBrowserRouter([
   {

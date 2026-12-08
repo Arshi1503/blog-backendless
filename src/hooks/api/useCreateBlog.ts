@@ -1,4 +1,3 @@
-import { type RegisterSchema } from "@/schemas/auth";
 import { axiosInstance } from "@/lib/axios";
 import { useMutation } from "@tanstack/react-query";
 import type { CreateBlogSchema } from "@/schemas/blog";
