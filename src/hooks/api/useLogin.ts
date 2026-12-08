@@ -3,6 +3,7 @@ import { useNavigate } from "react-router";
 import { type LoginSchema } from "@/schemas/auth";
 import { axiosInstance } from "@/lib/axios";
 import { useMutation } from "@tanstack/react-query";
+import toast from "react-hot-toast";
 
 function useLogin() {
   const { login } = useAuth();
@@ -21,11 +22,11 @@ function useLogin() {
         objectId: response.data.objectId,
         userToken: response.data["user-token"],
       });
-      alert("login success");
+      toast.success("login success");
       navigate("/");
     },
     onError: () => {
-      alert("Login Failed");
+      toast.error("Login Failed");
     },
   });
 }
